@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "aprendiz-ia-app"
+  },
+  "targets": {
+    "aprendiz-ia-app": {
+      "hosting": {
+        "gestao": [
+          "educain-guararapes"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
